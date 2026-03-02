@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+._*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large single-cell / sequencing objects
+Objects/
+data/
+bigsur_dir/
+*.h5ad
+*.h5
+*.loom
+*.mtx
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+
+# Outputs
+Final_Figures/
+GSEA/
+
+# Logs
+*.log
+slurm-*.out
